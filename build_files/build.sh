@@ -10,7 +10,6 @@ cp /ctx/nordvpn.yml /usr/share/ublue-os/just/nordvpn.just
 dnf5 install -y nordvpn nordvpn-gui
 
 dnf5 install -y plasma-nano.x86_64
-dnf5 install -y tail-tray.x86_64
 dnf5 install -y plasma-keyboard.x86_64
 
 dnf5 install -y plasma-mobile.x86_64
