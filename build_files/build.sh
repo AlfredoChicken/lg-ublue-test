@@ -9,13 +9,29 @@ cp /ctx/nordvpn.yml /usr/share/ublue-os/just/nordvpn.just
 
 dnf5 install -y nordvpn nordvpn-gui
 
+dnf5 install -y plasma-nano.x86_64
+dnf5 install -y tail-tray.aarch64
+dnf5 install -y plasma-keyboard.x86_64
+
+dnf5 install -y plasma-mobile.x86_64
+dnf5 install -y plasma-mobile-sounds.noarch
+
+dnf5 install -y plasma-bigscreen.x86_64
+dnf5 install -y plasma-bigscreen-wayland.noarch
+dnf5 install -y
+
+dnf5 install -y plasma-discover-libs.x86_64
+dnf5 install -y plasma-discover.x86_64
+dnf5 install -y plasma-discover-flatpak.x86_64
+dnf5 install -y plasma-discover-rpm-ostree.x86_64
+
 # Packages can be installed from any enabled yum repo on the image.
 # RPMfusion repos are available by default in ublue main images
 # List of rpmfusion packages can be found here:
 # https://mirrors.rpmfusion.org/mirrorlist?path=free/fedora/updates/43/x86_64/repoview/index.html&protocol=https&redirect=1
 
 # this installs a package from fedora repos
-dnf5 install -y tmux 
+dnf5 install -y tmux
 
 # Use a COPR Example:
 #
